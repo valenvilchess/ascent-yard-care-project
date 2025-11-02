@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"\" \"c:\\Users\\valen\\Documents\\Valentina\\Ascent yard care\\one-day-garden-makeover.html\")",
+      "Bash(start \"\" \"c:\\Users\\valen\\Documents\\Valentina\\Ascent yard care\\IMAGE-UPLOAD-GUIDE.txt\")",
+      "Bash(dir:*)",
+      "Bash(start \"\" \"c:\\Users\\valen\\Documents\\Valentina\\Ascent yard care\\images\\image1.jpg\")",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

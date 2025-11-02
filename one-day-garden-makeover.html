@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="One-Day Garden Makeover in Vancouver, BC. Professional landscape cleanup and garden restoration services. Transform your outdoor space with Ascent Yard Care's expert team in just 24 hours.">
+    <meta name="keywords" content="garden makeover Vancouver, landscape cleanup BC, one-day yard service, curb appeal Vancouver, garden restoration, Vancouver landscaping services, garden transformation Vancouver BC, yard makeover Vancouver">
+    <meta name="author" content="Ascent Yard Care">
+    <meta property="og:title" content="One-Day Garden Makeover in Vancouver, BC | Ascent Yard Care">
+    <meta property="og:description" content="Professional garden transformation — results you can trust. Complete landscape cleanup and restoration in just 24 hours.">
+    <meta property="og:type" content="website">
+    <meta name="geo.region" content="CA-BC">
+    <meta name="geo.placename" content="Vancouver">
+    <title>🌿 One-Day Garden Makeover in Vancouver, BC | Ascent Yard Care</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.7;
+            color: #4a4a4a;
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        .slide-in-left {
+            opacity: 0;
+        }
+
+        .slide-in-right {
+            opacity: 0;
+        }
+
+        .slide-in-left.visible {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+
+        .slide-in-right.visible {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hero Section */
+        .hero-banner {
+            background: linear-gradient(to bottom, #DCE8D6 0%, #CFE5CC 100%);
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .hero-content h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #2d5016;
+            margin-bottom: 1rem;
+            animation: fadeIn 1s ease-out 0.3s backwards;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            line-height: 1.2;
+        }
+
+        .hero-content .subtitle {
+            font-family: 'Lato', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 300;
+            color: #4a7c2c;
+            animation: fadeIn 1s ease-out 0.6s backwards;
+        }
+
+        /* Main Article Section */
+        .main-article {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 3rem;
+        }
+
+        .article-container {
+            background: white;
+        }
+
+        .article-intro {
+            margin: 3rem 0 4rem 0;
+            text-align: center;
+        }
+
+        .intro-text {
+            font-size: 1.3rem;
+            line-height: 1.9;
+            color: #4a4a4a;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .article-section {
+            margin: 4rem 0;
+        }
+
+        .article-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list,
+        .benefits-list {
+            list-style: none;
+            margin: 2rem 0;
+            padding: 0;
+        }
+
+        .service-list li,
+        .benefits-list li {
+            font-size: 1.05rem;
+            color: #666;
+            margin-bottom: 1rem;
+            padding-left: 2rem;
+            position: relative;
+            line-height: 1.7;
+        }
+
+        .service-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4a7c2c;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .benefits-list li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #4a7c2c;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .highlight-text {
+            background: linear-gradient(135deg, #f0f8f0 0%, #e8f5e9 100%);
+            padding: 1.5rem 2rem;
+            border-left: 4px solid #4a7c2c;
+            border-radius: 0 8px 8px 0;
+            font-style: italic;
+            color: #2d5016;
+            font-size: 1.1rem;
+            margin: 2rem 0;
+        }
+
+        /* Two Column Section */
+        .two-col-section {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin: 5rem 0;
+        }
+
+        .col-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+        }
+
+        .col-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+
+        .col-image {
+            width: 100%;
+            height: 450px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease;
+            background-color: #f0f0f0;
+        }
+
+        .col-image:hover {
+            transform: scale(1.02);
+        }
+
+        .col-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .col-image .image-placeholder {
+            height: 100%;
+        }
+
+        /* Inline Testimonial */
+        .inline-testimonial {
+            margin: 5rem 0;
+        }
+
+        .testimonial-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9f5e9 100%);
+            padding: 3rem 4rem;
+            border-radius: 12px;
+            border-left: 5px solid #4a7c2c;
+            position: relative;
+        }
+
+        .testimonial-box:before {
+            content: '"';
+            position: absolute;
+            top: -15px;
+            left: 30px;
+            font-size: 5rem;
+            color: #4a7c2c;
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+
+        .quote-text {
+            font-size: 1.25rem;
+            font-style: italic;
+            line-height: 1.8;
+            color: #4a4a4a;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .client-name {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #2d5016;
+            text-align: right;
+        }
+
+        /* Service Overview Section */
+        .service-overview {
+            max-width: 1400px;
+            margin: 6rem auto;
+            padding: 0 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .service-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 500;
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .service-text ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-text ul li {
+            font-size: 1.05rem;
+            color: #666;
+            margin-bottom: 1rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+
+        .service-text ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4a7c2c;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .service-image {
+            width: 100%;
+            height: 500px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s ease;
+        }
+
+        .service-image:hover {
+            transform: scale(1.02);
+        }
+
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #d4edda 0%, #a8d5ba 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2d5016;
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        /* Before & After Section */
+        .before-after-section {
+            background-color: #f8f9fa;
+            padding: 6rem 3rem;
+            margin: 4rem 0;
+        }
+
+        .before-after-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 500;
+            color: #2d5016;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .before-after-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .comparison-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .comparison-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .comparison-item:hover .comparison-image {
+            transform: scale(1.1);
+        }
+
+        .comparison-image {
+            width: 100%;
+            height: 400px;
+            transition: transform 0.5s ease;
+            overflow: hidden;
+            background-color: #f0f0f0;
+        }
+
+        .comparison-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .comparison-caption {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #2d5016;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Testimonial Section */
+        .testimonial-section {
+            max-width: 1000px;
+            margin: 6rem auto;
+            padding: 4rem 3rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9f5e9 100%);
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-section:before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 8rem;
+            color: #4a7c2c;
+            opacity: 0.15;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-quote {
+            font-size: 1.4rem;
+            font-style: italic;
+            line-height: 1.8;
+            color: #4a4a4a;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2d5016;
+        }
+
+        .testimonial-location {
+            font-size: 1rem;
+            color: #666;
+            margin-top: 0.3rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #CFE5CC 0%, #b8d8b0 100%);
+            padding: 6rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
+            background-size: 100px 100px;
+            opacity: 0.3;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3rem;
+            font-weight: 500;
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-section p {
+            font-size: 1.3rem;
+            color: #4a7c2c;
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 1.3rem 3.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            box-shadow: 0 8px 25px rgba(45, 80, 22, 0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s ease;
+        }
+
+        .cta-button:hover:before {
+            left: 100%;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(45, 80, 22, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(to bottom, #2d5016 0%, #1f3910 100%);
+            color: white;
+            padding: 4rem 3rem 2rem 3rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        .footer-description {
+            font-size: 1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #CFE5CC;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            font-size: 1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            opacity: 1;
+            color: #CFE5CC;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-icon:hover {
+            background: #4a7c2c;
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.8;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+                font-weight: 700;
+                letter-spacing: 0.06em;
+            }
+
+            .hero-content .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .main-article {
+                padding: 0 2rem;
+            }
+
+            .intro-text {
+                font-size: 1.15rem;
+            }
+
+            .article-section h2,
+            .col-text h2 {
+                font-size: 1.8rem;
+            }
+
+            .two-col-section {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+
+            .col-image {
+                height: 350px;
+            }
+
+            .testimonial-box {
+                padding: 2rem 2.5rem;
+            }
+
+            .quote-text {
+                font-size: 1.15rem;
+            }
+
+            .service-overview {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                margin: 4rem auto;
+            }
+
+            .service-image {
+                height: 350px;
+            }
+
+            .before-after-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .comparison-image {
+                height: 300px;
+            }
+
+            .cta-section h2 {
+                font-size: 2rem;
+            }
+
+            .cta-section p {
+                font-size: 1.1rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-banner {
+                padding: 2rem 1.5rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+                font-weight: 700;
+                letter-spacing: 0.05em;
+            }
+
+            .hero-content .subtitle {
+                font-size: 1rem;
+            }
+
+            .main-article {
+                padding: 0 1.5rem;
+            }
+
+            .intro-text {
+                font-size: 1.05rem;
+            }
+
+            .article-section h2,
+            .col-text h2 {
+                font-size: 1.5rem;
+            }
+
+            .article-section p,
+            .col-text p {
+                font-size: 1rem;
+            }
+
+            .highlight-text {
+                padding: 1.2rem 1.5rem;
+                font-size: 1rem;
+            }
+
+            .testimonial-box {
+                padding: 1.5rem 2rem;
+            }
+
+            .quote-text {
+                font-size: 1.05rem;
+            }
+
+            .service-overview {
+                padding: 0 1.5rem;
+            }
+
+            .before-after-section {
+                padding: 4rem 1.5rem;
+            }
+
+            .cta-section {
+                padding: 4rem 1.5rem;
+            }
+
+            .cta-button {
+                padding: 1.1rem 2.5rem;
+                font-size: 1rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>One-Day Garden Makeover</h1>
+            <p class="subtitle">Professional Garden Transformation — Results You Can Trust</p>
+        </div>
+    </section>
+
+    <!-- Main Article Section -->
+    <article class="main-article">
+        <div class="article-container">
+            <!-- Introduction -->
+            <section class="article-intro reveal">
+                <p class="intro-text">
+                    In Vancouver, where nature meets architecture, your garden is more than just greenery — it's the first impression of your home. At Ascent Yard Care, we believe every outdoor space holds potential. Our <strong>One-Day Garden Makeover</strong> service is designed to reveal that potential with precision, care, and speed.
+                </p>
+            </section>
+
+            <!-- What's Included Section -->
+            <section class="article-section reveal">
+                <h2>What's Included in a One-Day Garden Transformation?</h2>
+                <p>We offer a complete <strong>landscape cleanup and restoration in Vancouver, BC</strong> in just 24 hours. Our team arrives prepared to:</p>
+                <ul class="service-list">
+                    <li>Shape and trim shrubs with precision</li>
+                    <li>Level and top hedges for clean lines</li>
+                    <li>Prune ornamental trees to promote healthy growth</li>
+                    <li>Clean out garden beds and redefine edges</li>
+                    <li>Apply herbicide to eliminate lawn weeds</li>
+                    <li>Remove all cuttings and debris</li>
+                </ul>
+                <p class="highlight-text">Each task is performed with attention to detail and respect for your garden's original design.</p>
+            </section>
+
+            <!-- Two Column Layout: Why Choose + Image -->
+            <section class="two-col-section">
+                <div class="col-text reveal">
+                    <h2>Why Choose Ascent Yard Care?</h2>
+                    <p>We don't just tidy — we restore clarity, health, and <strong>curb appeal in Vancouver</strong>. Our clients choose us because:</p>
+                    <ul class="benefits-list">
+                        <li><strong>Visible results in a single day</strong> — No waiting weeks for transformation</li>
+                        <li><strong>Vancouver climate expertise</strong> — We understand local plant life and seasonal needs</li>
+                        <li><strong>Precision and professionalism</strong> — Every cut, every edge matters</li>
+                        <li><strong>Living system approach</strong> — We treat gardens as ecosystems, not just job sites</li>
+                    </ul>
+                    <p>Whether you're preparing for a home sale, hosting an event, or simply want to enjoy your outdoor space again, we're here to help with professional <strong>Vancouver landscaping services</strong>.</p>
+                </div>
+                <div class="col-image reveal">
+                    <img src="images/image1.jpg"
+                         alt="Professional garden makeover service in Vancouver - Ascent Yard Care team working on landscape transformation">
+                </div>
+            </section>
+
+            <!-- Client Testimonial -->
+            <section class="inline-testimonial reveal">
+                <div class="testimonial-box">
+                    <p class="quote-text">
+                        "We didn't want to change our garden — just help it breathe again. In one day, Ascent Yard Care revealed its beauty. It looks clean, elegant, and alive."
+                    </p>
+                    <p class="client-name">— Homeowner in North Saanich</p>
+                </div>
+            </section>
+
+            <!-- Additional Info Section -->
+            <section class="article-section reveal">
+                <h2>Perfect for Vancouver Homeowners</h2>
+                <p>Our <strong>one-day yard service</strong> is ideal for busy professionals, realtors preparing listings, and anyone who wants immediate <strong>garden restoration</strong> without the disruption of a multi-week project.</p>
+                <p>From North Vancouver to Richmond, we bring expertise in <strong>garden makeover Vancouver</strong> projects that respect both the natural beauty of the Pacific Northwest and the unique character of each home.</p>
+            </section>
+        </div>
+    </article>
+
+    <!-- Before & After Section -->
+    <section class="before-after-section">
+        <h2 class="reveal">Amazing Transformations</h2>
+        <div class="before-after-container">
+            <div class="comparison-item reveal">
+                <div class="comparison-image">
+                    <img src="images/image2.jpg"
+                         alt="Before garden makeover - overgrown yard in Vancouver BC needing landscape cleanup">
+                </div>
+                <div class="comparison-caption">Before</div>
+            </div>
+            <div class="comparison-item reveal">
+                <div class="comparison-image">
+                    <img src="images/image3.jpg"
+                         alt="After garden makeover - beautifully transformed garden by Ascent Yard Care Vancouver">
+                </div>
+                <div class="comparison-caption">After</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section reveal">
+        <p class="testimonial-quote">
+            "The transformation was absolutely incredible! What was a tired, overgrown mess in the morning had become a stunning garden paradise by evening. The team was professional, efficient, and clearly knew exactly what plants would thrive in our yard. It's been six months and everything still looks amazing!"
+        </p>
+        <div class="testimonial-author">Sarah Chen</div>
+        <div class="testimonial-location">North Vancouver, BC</div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section reveal">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Garden?</h2>
+            <p>Let's bring out the best in your outdoor space</p>
+            <p style="font-size: 1.1rem; margin: 1.5rem 0;">📍 Serving Vancouver, BC and surrounding areas</p>
+            <a href="https://www.ascentyardcare.com/contact" class="cta-button">Get Your Quote Today</a>
+            <p style="font-size: 1rem; margin-top: 1.5rem; opacity: 0.9;">💬 Message us on Instagram <a href="https://instagram.com/ascent_yard_care" style="color: white; text-decoration: underline;" target="_blank">@ascent_yard_care</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">Ascent Yard Care</div>
+                <p class="footer-description">
+                    Professional garden makeover services in Vancouver, BC. Transforming outdoor spaces with expertise, passion, and a commitment to sustainable landscaping practices.
+                </p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Facebook">f</a>
+                    <a href="#" class="social-icon" aria-label="Instagram">i</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">t</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Vancouver, BC</p>
+                <p>Phone: +1 (250) 886-0338</p>
+                <a href="mailto:ascentyardcare@gmail.com">ascentyardcare@gmail.com</a>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <p>Vancouver</p>
+                <p>North Vancouver</p>
+                <p>West Vancouver</p>
+                <p>Burnaby</p>
+                <p>Richmond</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Ascent Yard Care | Professional Garden Makeover Services | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Scroll Animations and Lazy Loading -->
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with animation classes
+        document.querySelectorAll('.slide-in-left, .slide-in-right, .reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Lazy loading for images
+        document.addEventListener('DOMContentLoaded', () => {
+            const images = document.querySelectorAll('img[data-src]');
+
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.add('loaded');
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => imageObserver.observe(img));
+        });
+
+        // Smooth scroll for CTA button
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

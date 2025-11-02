@@ -1,0 +1,140 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║              HOW TO UPLOAD YOUR IMAGES - STEP BY STEP GUIDE                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📸 STEP 1: PREPARE YOUR IMAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+You need 3 images:
+
+Image 1: Main service image (for "Why Choose Ascent Yard Care?" section)
+   ✓ Shows team working or finished garden
+   ✓ Should be 800-1200px wide
+   ✓ Save as: garden-transformation.jpg
+
+Image 2: Before image (for Before & After comparison)
+   ✓ Shows overgrown or untidy garden
+   ✓ Should be 600-800px wide
+   ✓ Save as: before-garden.jpg
+
+Image 3: After image (for Before & After comparison)
+   ✓ Shows beautiful, transformed garden
+   ✓ Should be 600-800px wide
+   ✓ Save as: after-garden.jpg
+
+
+📁 STEP 2: SAVE YOUR IMAGES TO THE CORRECT FOLDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open File Explorer (Windows Key + E)
+
+2. Navigate to this folder:
+   C:\Users\valen\Documents\Valentina\Ascent yard care\images
+
+3. Copy or move your 3 images into this "images" folder
+
+4. Make sure the file names are EXACTLY:
+   • garden-transformation.jpg
+   • before-garden.jpg
+   • after-garden.jpg
+
+   ⚠️ IMPORTANT: File names must match exactly (including lowercase)!
+
+
+✅ STEP 3: VERIFY YOUR IMAGES ARE IN THE RIGHT PLACE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After copying your images, your folder should look like this:
+
+   C:\Users\valen\Documents\Valentina\Ascent yard care\
+   ├── images\
+   │   ├── garden-transformation.jpg
+   │   ├── before-garden.jpg
+   │   └── after-garden.jpg
+   └── one-day-garden-makeover.html
+
+
+🌐 STEP 4: TEST YOUR PAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open one-day-garden-makeover.html in your browser
+
+2. Scroll down to see your images appear:
+   • Main image appears in "Why Choose Ascent Yard Care?" section
+   • Before & After images appear in the comparison section
+
+3. Test on mobile by resizing your browser window (Ctrl + Shift + I, then click device toolbar)
+
+
+🎨 OPTIONAL: OPTIMIZE YOUR IMAGES (RECOMMENDED)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For faster loading, compress your images before uploading:
+
+Option 1 - Online Tools (Free):
+   • TinyPNG.com - drag and drop your images
+   • Squoosh.app - Google's image compressor
+
+Option 2 - Windows Photo App:
+   • Open image in Photos app
+   • Click "..." → Resize → Choose Large (1024px)
+   • Save as new file
+
+
+🔧 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: Images not showing up
+
+Solutions:
+✓ Check file names match exactly (case-sensitive)
+✓ Make sure images are in the "images" folder
+✓ Try refreshing the page (Ctrl + F5 for hard refresh)
+✓ Check file extensions are .jpg (not .jpeg or .png)
+
+
+Problem: Images look stretched or cropped weird
+
+Solutions:
+✓ Images should be landscape orientation (wider than tall)
+✓ Recommended dimensions:
+  - Main image: 1200x800px (3:2 ratio)
+  - Before/After: 800x600px (4:3 ratio)
+
+
+Problem: Images are too large / page loads slowly
+
+Solutions:
+✓ Compress images using TinyPNG.com
+✓ Keep file sizes under 500KB each
+✓ Use JPG format instead of PNG
+
+
+📱 MOBILE DISPLAY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Your images are automatically responsive! They will:
+✓ Scale to fit any screen size
+✓ Maintain proper aspect ratio
+✓ Load with lazy loading (only when user scrolls to them)
+✓ Work beautifully on phones, tablets, and desktops
+
+
+💡 TIPS FOR BEST RESULTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Use high-quality images (but compressed)
+2. Make sure lighting is good (bright, clear photos)
+3. Show before/after from similar angles
+4. Include people working for authenticity (if possible)
+5. Showcase Vancouver-specific gardens (local plants, style)
+
+
+Need help? Check the code has these image references:
+• images/garden-transformation.jpg (line ~860)
+• images/before-garden.jpg (line ~890)
+• images/after-garden.jpg (line ~898)
+
+═══════════════════════════════════════════════════════════════════════════════
+                    You're all set! Happy uploading! 🌿
+═══════════════════════════════════════════════════════════════════════════════
